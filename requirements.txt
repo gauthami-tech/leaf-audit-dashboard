@@ -1,0 +1,6 @@
+dash==2.14.2
+dash-bootstrap-components==1.6.0
+pandas==2.2.1
+sqlalchemy==2.0.28
+pyodbc==5.1.0
+python-dotenv==1.0.1
